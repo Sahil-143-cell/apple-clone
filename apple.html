@@ -1,0 +1,221 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Apple - Think Different</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark apple-navbar">
+        <div class="container">
+
+            <a class="navbar-brand" href="#home">
+                <span class="apple-logo">●</span>
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarMenu">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#iphone">iPhone</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#mac">Mac</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#ipad">iPad</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#products">Products</a></li>
+                </ul>
+
+                <a href="#products" class="nav-link bag-link">Bag</a>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- IPHONE HERO SECTION -->
+    <section id="home" class="hero iphone-hero">
+        <div class="container text-center">
+
+            <h1>iPhone 17 Pro</h1>
+            <h3>Pro. Beyond.</h3>
+
+            <p>Discover a whole new level of performance.</p>
+
+            <div class="hero-buttons">
+                <a href="#iphone" class="btn apple-btn">Learn more</a>
+                <button class="btn outline-btn buy-btn"
+                    data-product="iPhone 17 Pro">Buy</button>
+            </div>
+
+            <div class="phone-visual">
+                <div class="phone-camera"></div>
+                <div class="phone-screen">
+                    <div class="screen-glow"></div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- MAC SECTION -->
+    <section id="mac" class="hero mac-hero">
+        <div class="container text-center">
+
+            <h1>MacBook Air</h1>
+            <h3>Designed to go places.</h3>
+
+            <p>Power and portability come together.</p>
+
+            <div class="hero-buttons">
+                <a href="#products" class="btn apple-btn">Learn more</a>
+                <button class="btn outline-btn buy-btn"
+                    data-product="MacBook Air">Buy</button>
+            </div>
+
+            <div class="laptop-visual">
+                <div class="laptop-screen">
+                    <div class="laptop-wallpaper"></div>
+                </div>
+                <div class="laptop-base"></div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- IPAD SECTION -->
+    <section id="ipad" class="hero ipad-hero">
+        <div class="container text-center">
+
+            <h1>iPad Pro</h1>
+            <h3>Thinpossible.</h3>
+
+            <p>Creativity has a new canvas.</p>
+
+            <div class="hero-buttons">
+                <a href="#products" class="btn apple-btn">Learn more</a>
+                <button class="btn outline-btn buy-btn"
+                    data-product="iPad Pro">Buy</button>
+            </div>
+
+            <div class="tablet-visual">
+                <div class="tablet-screen">
+                    <div class="tablet-art"></div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- PRODUCT CARDS -->
+    <section id="products" class="products-section">
+        <div class="container-fluid">
+            <h2 class="text-center mb-4">Explore Apple Products</h2>
+
+            <div class="row g-3">
+
+                <div class="col-md-6">
+                    <div class="product-card watch-card">
+                        <h2>Apple Watch</h2>
+                        <h5>More than you ever imagined.</h5>
+
+                        <button class="btn apple-btn buy-btn"
+                            data-product="Apple Watch">Buy</button>
+
+                        <div class="watch-visual">
+                            <div class="watch-face"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="product-card airpods-card">
+                        <h2>AirPods Pro</h2>
+                        <h5>Sound that moves you.</h5>
+
+                        <button class="btn apple-btn buy-btn"
+                            data-product="AirPods Pro">Buy</button>
+
+                        <div class="airpods-visual">
+                            <div class="earbud"></div>
+                            <div class="earbud"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="product-card ipad-card">
+                        <h2>iPad</h2>
+                        <h5>Magic in every touch.</h5>
+
+                        <button class="btn apple-btn buy-btn"
+                            data-product="iPad">Buy</button>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="product-card mac-card">
+                        <h2>Mac Studio</h2>
+                        <h5>Power to create anything.</h5>
+
+                        <button class="btn apple-btn buy-btn"
+                            data-product="Mac Studio">Buy</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="apple-footer">
+        <div class="container">
+
+            <p>
+                This is a student practice project.
+                It is not an official Apple website.
+            </p>
+
+            <hr>
+
+            <div class="row">
+                <div class="col-md-6">
+                    <h5>Apple Clone</h5>
+                    <p>Built with HTML, CSS, JavaScript and Bootstrap.</p>
+                </div>
+
+                <div class="col-md-6 text-md-end">
+                    <a href="#home">Back to top ↑</a>
+                    <p class="mt-3">© <span id="year"></span> Demo Website</p>
+                </div>
+            </div>
+
+        </div>
+    </footer>
+
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
